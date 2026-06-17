@@ -1,0 +1,209 @@
+.unit-page {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.page-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(0, 210, 255, 0.2);
+}
+
+.page-title {
+    font-size: 1.8rem;
+    color: var(--primary-blue);
+    margin-bottom: 8px;
+    text-shadow: var(--text-glow);
+}
+
+.page-title i {
+    margin-right: 12px;
+}
+
+.page-subtitle {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.4);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.unit-form-card,
+.unit-table-card {
+    background: var(--panel-bg);
+    border: var(--border-glow);
+    margin-bottom: 30px;
+    box-shadow: 0 0 20px rgba(0, 210, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.card-header {
+    padding: 18px 25px;
+    border-bottom: 1px solid rgba(0, 210, 255, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-header h3 {
+    font-size: 1.1rem;
+    color: var(--primary-blue);
+}
+
+.card-header h3 i {
+    margin-right: 10px;
+}
+
+.unit-count {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.unit-form .form-row {
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+}
+
+.unit-form .form-group {
+    flex: 1;
+}
+
+.unit-form .form-group.form-actions {
+    flex: 0 0 auto;
+}
+
+.unit-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.9rem;
+}
+
+.unit-form .required {
+    color: #ff4136;
+    margin-left: 4px;
+}
+
+.btn-primary {
+    background: rgba(0, 210, 255, 0.1);
+    min-width: 140px;
+}
+
+.btn-primary:hover {
+    background: var(--primary-blue);
+    color: var(--bg-dark);
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.unit-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.unit-table thead th {
+    background: rgba(0, 50, 100, 0.3);
+    color: var(--primary-blue);
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-bottom: 2px solid rgba(0, 210, 255, 0.3);
+}
+
+.unit-table tbody td {
+    padding: 14px 16px;
+    border-bottom: 1px solid rgba(0, 210, 255, 0.1);
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.9rem;
+}
+
+.unit-table tbody tr:hover {
+    background: rgba(0, 210, 255, 0.05);
+}
+
+.unit-name-cell {
+    font-weight: 500;
+    color: #fff;
+}
+
+.unit-time-cell {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.85rem;
+}
+
+.unit-action-cell {
+    text-align: center;
+}
+
+.btn-delete {
+    background: transparent;
+    border: 1px solid rgba(255, 65, 54, 0.5);
+    color: rgba(255, 65, 54, 0.8);
+    padding: 6px 14px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+}
+
+.btn-delete:hover {
+    background: rgba(255, 65, 54, 0.1);
+    border-color: #ff4136;
+    color: #ff4136;
+}
+
+.btn-delete i {
+    margin-right: 5px;
+}
+
+.empty-row td {
+    padding: 60px 16px;
+    text-align: center;
+}
+
+.empty-state {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.empty-state i {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    display: block;
+    opacity: 0.5;
+}
+
+.empty-state p {
+    font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+    .unit-form .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .unit-form .form-group.form-actions {
+        width: 100%;
+    }
+
+    .btn-primary {
+        width: 100%;
+    }
+
+    .page-title {
+        font-size: 1.4rem;
+    }
+
+    .card-header {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+}
