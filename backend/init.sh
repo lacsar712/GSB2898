@@ -4,8 +4,11 @@ echo "Waiting for database..."
 # 简单的等待逻辑
 sleep 5
 
+echo "Making migrations..."
+python manage.py makemigrations --noinput
+
 echo "Applying migrations..."
-python manage.py migrate
+python manage.py migrate --noinput
 
 echo "Creating superuser if not exists..."
 python manage.py shell <<EOF
