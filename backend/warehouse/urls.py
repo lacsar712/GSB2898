@@ -6,7 +6,7 @@ urlpatterns = [
     path('logout/', views.user_logout, name='logout'),
     path('', views.dashboard, name='dashboard'),
     path('goods-entry/', views.menu_page, {'page_name': 'goods-entry'}, name='goods-entry'),
-    path('unit-management/', views.menu_page, {'page_name': 'unit-management'}, name='unit-management'),
+    path('unit-management/', views.unit_management_page, name='unit-management'),
     path('category-management/', views.menu_page, {'page_name': 'category-management'}, name='category-management'),
     path('variety-management/', views.menu_page, {'page_name': 'variety-management'}, name='variety-management'),
     path('query-export/', views.menu_page, {'page_name': 'query-export'}, name='query-export'),
@@ -15,4 +15,8 @@ urlpatterns = [
     path('approval/', views.menu_page, {'page_name': 'approval'}, name='approval'),
     path('attendance-staff/', views.menu_page, {'page_name': 'attendance-staff'}, name='attendance-staff'),
     path('outbound-staff/', views.menu_page, {'page_name': 'outbound-staff'}, name='outbound-staff'),
+
+    path('api/units/', views.unit_list, name='unit-list'),
+    path('api/units/create/', views.unit_create, name='unit-create'),
+    path('api/units/<int:unit_id>/delete/', views.unit_delete, name='unit-delete'),
 ]

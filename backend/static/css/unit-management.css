@@ -1,0 +1,243 @@
+.unit-management-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.page-header {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.page-title {
+    font-size: 1.8rem;
+    color: var(--primary-blue);
+    text-shadow: var(--text-glow);
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.page-subtitle {
+    font-size: 0.75rem;
+    color: rgba(0, 210, 255, 0.5);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.panel-tech {
+    background: var(--panel-bg);
+    border: var(--border-glow);
+    margin-bottom: 25px;
+    position: relative;
+    overflow: hidden;
+}
+
+.panel-tech::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: var(--primary-blue);
+    box-shadow: 0 0 10px var(--primary-blue);
+}
+
+.panel-header {
+    padding: 20px 25px;
+    border-bottom: 1px solid rgba(0, 210, 255, 0.15);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    position: relative;
+}
+
+.panel-header h2 {
+    font-size: 1.1rem;
+    color: var(--primary-blue);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.panel-header h2 i {
+    font-size: 1.2rem;
+}
+
+.panel-line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(0, 210, 255, 0.3), transparent);
+}
+
+.unit-count {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+    background: rgba(0, 210, 255, 0.1);
+    padding: 5px 12px;
+    border: 1px solid rgba(0, 210, 255, 0.2);
+    clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+}
+
+.panel-body {
+    padding: 25px;
+}
+
+.unit-form .form-row {
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+}
+
+.unit-form .form-group {
+    flex: 1;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.form-label .required {
+    color: #ff4136;
+    margin-left: 3px;
+}
+
+.form-actions {
+    padding-bottom: 20px;
+}
+
+.btn-primary {
+    background: rgba(0, 210, 255, 0.15);
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.table-tech {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.table-tech thead th {
+    background: rgba(0, 210, 255, 0.1);
+    color: var(--primary-blue);
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 600;
+    border-bottom: 2px solid rgba(0, 210, 255, 0.3);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.table-tech tbody td {
+    padding: 14px 16px;
+    border-bottom: 1px solid rgba(0, 210, 255, 0.08);
+    color: rgba(255, 255, 255, 0.85);
+    transition: background 0.2s;
+}
+
+.table-tech tbody tr:hover td {
+    background: rgba(0, 210, 255, 0.05);
+}
+
+.table-tech tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.unit-name-cell {
+    font-weight: 500;
+    color: #fff;
+}
+
+.unit-name-cell::before {
+    content: '▸';
+    color: var(--primary-blue);
+    margin-right: 8px;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-action {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: rgba(255, 255, 255, 0.7);
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: all 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-action:hover {
+    border-color: var(--primary-blue);
+    color: var(--primary-blue);
+    background: rgba(0, 210, 255, 0.1);
+}
+
+.btn-danger:hover {
+    border-color: #ff4136;
+    color: #ff4136;
+    background: rgba(255, 65, 54, 0.1);
+}
+
+.empty-row td {
+    padding: 40px 16px !important;
+    text-align: center;
+}
+
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.empty-state i {
+    font-size: 3rem;
+    opacity: 0.5;
+}
+
+.empty-state p {
+    font-size: 0.9rem;
+}
+
+.index-cell {
+    font-family: 'Courier New', monospace;
+    color: rgba(0, 210, 255, 0.6);
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .unit-form .form-row {
+        flex-direction: column;
+    }
+
+    .form-actions {
+        padding-bottom: 0;
+        width: 100%;
+    }
+
+    .form-actions .btn-tech {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .page-title {
+        font-size: 1.4rem;
+    }
+}

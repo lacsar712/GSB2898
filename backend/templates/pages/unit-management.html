@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="/static/css/unit-management.css">
+{% endblock %}
+
+{% block content %}
+<div class="unit-management-container">
+    <div class="page-header">
+        <h1 class="page-title">
+            <i class="bi bi-rulers"></i> 单位管理
+        </h1>
+        <p class="page-subtitle">UNIT MANAGEMENT SYSTEM</p>
+    </div>
+
+    <div class="panel-tech form-panel">
+        <div class="panel-header">
+            <h2><i class="bi bi-plus-circle"></i> 新增单位</h2>
+            <div class="panel-line"></div>
+        </div>
+        <div class="panel-body">
+            <form id="unit-form" class="unit-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">单位名称 <span class="required">*</span></label>
+                        <input type="text" id="unit-name" class="input-tech" placeholder="请输入单位名称（如：箱、件、个）" maxlength="50" autocomplete="off">
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-tech btn-primary">
+                            <i class="bi bi-save"></i> 添加单位
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="panel-tech table-panel">
+        <div class="panel-header">
+            <h2><i class="bi bi-list-ul"></i> 单位列表</h2>
+            <div class="panel-line"></div>
+            <span class="unit-count" id="unit-count">共 0 条</span>
+        </div>
+        <div class="panel-body">
+            <div class="table-container">
+                <table class="table-tech" id="unit-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 80px;">序号</th>
+                            <th>单位名称</th>
+                            <th style="width: 200px;">创建时间</th>
+                            <th style="width: 120px;">操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="unit-tbody">
+                        <tr class="empty-row">
+                            <td colspan="4">
+                                <div class="empty-state">
+                                    <i class="bi bi-inbox"></i>
+                                    <p>暂无单位数据</p>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="/static/js/unit-management.js"></script>
+{% endblock %}
