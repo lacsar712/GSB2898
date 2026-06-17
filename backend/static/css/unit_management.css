@@ -1,0 +1,111 @@
+.unit-page {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.unit-form-panel,
+.unit-table-panel {
+    background: var(--panel-bg);
+    border: var(--border-glow);
+    padding: 30px;
+}
+
+.panel-title {
+    color: var(--primary-blue);
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(0, 210, 255, 0.15);
+    text-shadow: var(--text-glow);
+}
+
+.panel-title i {
+    margin-right: 8px;
+}
+
+.unit-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.form-group {
+    flex: 1;
+}
+
+.form-group label {
+    display: block;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+.form-group .input-tech {
+    margin-bottom: 0;
+}
+
+.btn-submit {
+    white-space: nowrap;
+    padding: 12px 30px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.tech-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tech-table thead th {
+    background: rgba(0, 210, 255, 0.08);
+    color: var(--primary-blue);
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    border-bottom: 1px solid rgba(0, 210, 255, 0.2);
+    white-space: nowrap;
+}
+
+.tech-table tbody tr {
+    border-bottom: 1px solid rgba(0, 210, 255, 0.08);
+    transition: background 0.2s;
+}
+
+.tech-table tbody tr:hover {
+    background: rgba(0, 210, 255, 0.05);
+}
+
+.tech-table tbody td {
+    padding: 12px 16px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.9rem;
+}
+
+.tech-table .empty-row td {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.3);
+    padding: 40px 16px;
+    font-size: 0.95rem;
+}
+
+.btn-delete {
+    background: transparent;
+    border: 1px solid rgba(255, 65, 54, 0.5);
+    color: #ff4136;
+    padding: 5px 14px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: all 0.3s;
+    clip-path: polygon(8% 0, 100% 0, 92% 100%, 0% 100%);
+}
+
+.btn-delete:hover {
+    background: rgba(255, 65, 54, 0.15);
+    box-shadow: 0 0 8px rgba(255, 65, 54, 0.3);
+}
